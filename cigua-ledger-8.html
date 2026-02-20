@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="Cigua Ledger"/>
+<meta name="theme-color" content="#c8b86a"/>
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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"/>
+<title>CIGUA LEDGER</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#0f0e0a;color:#f0ede4;font-family:'Space Grotesk',sans-serif;}
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-track{background:#1a1810;}
+::-webkit-scrollbar-thumb{background:#c8b86a;border-radius:2px;}
+input,select,textarea{font-family:'JetBrains Mono',monospace!important;}
+input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+const { useState, useEffect } = React;
+
+const LANG = {
+  es: {
+    dashboard:"DASHBOARD", trips:"VIAJES", genSum:"RESUMEN GENERAL",
+    tripsReg:"VIAJES REGISTRADOS", grossTotal:"Gross Total", taxes:"Taxes",
+    profit:"Ganancia", reserve:"reservar", afterTaxes:"despues taxes",
+    rpmAvg:"RPM Prom", cpmAvg:"CPM Prom", miles:"Millas", miPerMonth:"mi/mes",
+    grossPerMi:"gross/mi", costPerMi:"costo/mi", lastTrips:"ULTIMOS VIAJES",
+    noTripsYet:"SIN VIAJES AUN", noTripsMsg:"Ve a VIAJES para registrar tu primer viaje",
+    noTrips:"SIN VIAJES", noTripsMsg2:"Presiona + NUEVO VIAJE para comenzar",
+    myTrips:"MIS", perTripRec:"REGISTRO POR VIAJE", newTrip:"+ NUEVO VIAJE",
+    configure:"CONFIGURAR", oilTitle:"ACEITE", oilLastOdo:"Odometro ultimo cambio (mi)",
+    oilLastDate:"Fecha del ultimo cambio", oilInterval:"Intervalo",
+    oilConv:"Convencional", oilRec:"Recomendado", oilSemi:"Semi-sintetico", oilFull:"Sintetico",
+    close:"CERRAR", regToday:"REGISTRAR HOY", oilNoRec:"SIN REGISTRO", oilEvery:"CADA",
+    oilOk:"OK", oilSoon:"CAMBIO PRONTO", oilDue:"CAMBIO NECESARIO",
+    oilLeft:"MI RESTANTES", oilSince:"MI",
+    proxFri:"PROXIMOS VIERNES", nextBadge:"PROXIMO",
+    route:"Ruta", date:"Fecha", num:"Numero",
+    from:"Inicio", to:"Destino", client:"Cliente / Broker",
+    miSection:"Millas", deadHead:"Dead Head", loaded:"Cargadas",
+    totalAuto:"Total (auto)", odoStart:"Odo Inicio", odoEnd:"Odo Fin", realMi:"Mi. Reales",
+    income:"Ingresos", gross:"Gross ($)", bonus:"Bonus ($)",
+    fuel:"Gasolina", gallons:"Galones", priceGal:"Precio/Gal", addFuel:"+ Agregar carga",
+    otherCosts:"Otros Gastos", tolls:"Tolls ($)", maint:"Mantenimiento ($)", other:"Otros ($)",
+    taxSection:"Taxes", taxPctInc:"% INGRESO", taxIRS:"IRS $/MILLA",
+    taxPct:"% Tax", irsRate:"IRS Rate", customPct:"% Custom",
+    cancel:"CANCELAR", saveTrip:"GUARDAR VIAJE", saveEdit:"GUARDAR CAMBIOS",
+    livePreview:"RESUMEN EN VIVO",
+    fuelLbl:"Gasolina", othersLbl:"Otros", netLbl:"Neto", totalDed:"Total Ded.",
+    gainLbl:"GANANCIA", mileAnal:"ANALISIS POR MILLA",
+    fixedPro:"Fijos prorrateados", taxRes:"Tax reserve", cpmTot:"CPM TOTAL",
+    excellent:"EXCELENTE", good:"BUENO", tight:"AJUSTADO", danger:"PELIGRO", shortTrip:"VIAJE CORTO",
+    delTrip:"ELIMINAR", editTrip:"EDITAR", confirmDel:"Eliminar viaje?",
+    notes:"Notas", notesPlh:"Observaciones del viaje...",
+    deadLbl:"dead", loadedLbl:"cargado", miLbl:"MILLAS", incLbl:"INGRESOS", plLbl:"P&L",
+    vanLbl:"Van", insLbl:"Seguro", langBtn:"EN",
+    dlReport:"DESCARGAR INFORME", newVerb:"NUEVO", editVerb:"EDITAR", tripNoun:"VIAJE",
+    lastChange:"ULTIMO CAMBIO", noRecord:"SIN REGISTRO",
+  },
+  en: {
+    dashboard:"DASHBOARD", trips:"TRIPS", genSum:"GENERAL SUMMARY",
+    tripsReg:"TRIPS RECORDED", grossTotal:"Gross Total", taxes:"Taxes",
+    profit:"Profit", reserve:"set aside", afterTaxes:"after taxes",
+    rpmAvg:"Avg RPM", cpmAvg:"Avg CPM", miles:"Miles", miPerMonth:"mi/month",
+    grossPerMi:"gross/mi", costPerMi:"cost/mi", lastTrips:"RECENT TRIPS",
+    noTripsYet:"NO TRIPS YET", noTripsMsg:"Go to TRIPS to log your first trip",
+    noTrips:"NO TRIPS", noTripsMsg2:"Press + NEW TRIP to get started",
+    myTrips:"MY", perTripRec:"PER-TRIP RECORD", newTrip:"+ NEW TRIP",
+    configure:"CONFIGURE", oilTitle:"OIL CHANGE", oilLastOdo:"Odometer at last change (mi)",
+    oilLastDate:"Date of last change", oilInterval:"Interval",
+    oilConv:"Conventional", oilRec:"Recommended", oilSemi:"Semi-synthetic", oilFull:"Full synthetic",
+    close:"CLOSE", regToday:"LOG TODAY", oilNoRec:"NO RECORD", oilEvery:"EVERY",
+    oilOk:"OK", oilSoon:"CHANGE SOON", oilDue:"CHANGE NEEDED",
+    oilLeft:"MI REMAINING", oilSince:"MI",
+    proxFri:"UPCOMING FRIDAYS", nextBadge:"NEXT",
+    route:"Route", date:"Date", num:"Number",
+    from:"Origin", to:"Destination", client:"Client / Broker",
+    miSection:"Miles", deadHead:"Dead Head", loaded:"Loaded Miles",
+    totalAuto:"Total (auto)", odoStart:"Odo Start", odoEnd:"Odo End", realMi:"Real Miles",
+    income:"Income", gross:"Gross ($)", bonus:"Bonus ($)",
+    fuel:"Fuel", gallons:"Gallons", priceGal:"Price/Gal", addFuel:"+ Add fuel stop",
+    otherCosts:"Other Costs", tolls:"Tolls ($)", maint:"Maintenance ($)", other:"Other ($)",
+    taxSection:"Taxes", taxPctInc:"% INCOME", taxIRS:"IRS $/MILE",
+    taxPct:"% Tax", irsRate:"IRS Rate", customPct:"% Custom",
+    cancel:"CANCEL", saveTrip:"SAVE TRIP", saveEdit:"SAVE CHANGES",
+    livePreview:"LIVE SUMMARY",
+    fuelLbl:"Fuel", othersLbl:"Other", netLbl:"Net", totalDed:"Total Ded.",
+    gainLbl:"PROFIT", mileAnal:"PER-MILE ANALYSIS",
+    fixedPro:"Fixed (prorated)", taxRes:"Tax reserve", cpmTot:"TOTAL CPM",
+    excellent:"EXCELLENT", good:"GOOD", tight:"TIGHT", danger:"DANGER", shortTrip:"SHORT TRIP",
+    delTrip:"DELETE", editTrip:"EDIT", confirmDel:"Delete this trip?",
+    notes:"Notes", notesPlh:"Trip notes...",
+    deadLbl:"dead", loadedLbl:"loaded", miLbl:"MILES", incLbl:"INCOME", plLbl:"P&L",
+    vanLbl:"Van", insLbl:"Insurance", langBtn:"ES",
+    dlReport:"DOWNLOAD REPORT", newVerb:"NEW", editVerb:"EDIT", tripNoun:"TRIP",
+    lastChange:"LAST CHANGE", noRecord:"NO RECORD",
+  }
+};
+
+const VAN_MO=650, INS_MO=935, FIXED_MO=1585, BASE_MI=8000;
+const LS_T="cigua_trips", LS_O="cigua_oil", LS_L="cigua_lang";
+const D = v => "$" + Math.abs(+v).toFixed(2);
+const DC = v => "$" + Math.abs(+v).toFixed(3);
+const uid = () => Math.random().toString(36).slice(2,9);
+
+const T = {
+  bg:"#0f0e0a", bg2:"#1a1810", bg3:"#252318",
+  border:"#2e2b20", gold:"#c8b86a", text:"#f0ede4",
+  muted:"#7a7460", green:"#22c55e", red:"#ef4444",
+  orange:"#f97316", yellow:"#eab308"
+};
+
+const INP = {width:"100%",background:T.bg3,border:"1px solid "+T.border,borderRadius:6,color:T.text,padding:"10px 12px",fontFamily:"'JetBrains Mono',monospace",fontSize:13,outline:"none",boxSizing:"border-box"};
+const RO = {...INP, background:T.bg2, color:T.muted, cursor:"not-allowed"};
+
+function avgMi(trips) {
+  const by = {};
+  trips.forEach(t => { if(t.date){const k=t.date.slice(0,7); by[k]=(by[k]||0)+(t.totalMi||0);} });
+  const keys = Object.keys(by).sort().reverse();
+  if(keys.length < 3) return BASE_MI;
+  return keys.slice(0,3).reduce((s,k) => s+by[k], 0) / 3 || BASE_MI;
+}
+
+function proRate(mi, base) {
+  const b = base || BASE_MI;
+  const van = mi*VAN_MO/b, ins = mi*INS_MO/b;
+  return {van, ins, total:van+ins, rate:FIXED_MO/b};
+}
+
+function getFridays() {
+  const out = [], d = new Date();
+  d.setHours(0,0,0,0);
+  const day = d.getDay();
+  d.setDate(d.getDate() + (day===5 ? 0 : day<5 ? 5-day : 7-(day-5)));
+  for(let i=0; i<8; i++) { out.push(new Date(d)); d.setDate(d.getDate()+7); }
+  return out;
+}
+
+function calcTrip(f, base) {
+  const dead = +f.dead||0, load = +f.load||0, mi = dead+load;
+  const gross = (+f.gross||0) + (+f.bonus||0);
+  const rows = (f.fuelRows||[]).map(r => ({...r, g:+r.g||0, p:+r.p||0, t:(+r.g||0)*(+r.p||0)}));
+  const gas = rows.reduce((s,r) => s+r.t, 0), gal = rows.reduce((s,r) => s+r.g, 0);
+  const varO = (+f.tolls||0) + (+f.maint||0) + (+f.other||0);
+  const ded = gas+varO, net = gross-ded;
+  const pct = f.taxPct==="custom" ? (+f.taxPctVal||25)/100 : +(f.taxPct||0.25);
+  let taxes=0, taxLbl="";
+  if(f.taxMode==="mi") {
+    const rate = +(f.miRate||0.70);
+    taxes = Math.max(0, gross - mi*rate - varO) * pct;
+    taxLbl = Math.round(pct*100)+"% IRS $"+rate.toFixed(2)+"/mi";
+  } else {
+    taxes = Math.max(0, net*pct);
+    taxLbl = Math.round(pct*100)+"% net";
+  }
+  const profit = net - taxes;
+  const pro = proRate(mi, base);
+  const opCost = gas + varO + pro.total;
+  const rpm = mi>0 ? gross/mi : 0;
+  const cpm = mi>0 ? (opCost+taxes)/mi : 0;
+  const mgn = rpm>0 ? (rpm-cpm)/rpm : 0;
+  const mgnCol = mgn>=0.5 ? T.green : mgn>=0.4 ? T.yellow : mgn>=0.3 ? T.orange : T.red;
+  const odoReal = Math.max(0, (+f.odoEnd||0) - (+f.odoStart||0));
+  const mpg = gal>0 && mi>0 ? mi/gal : 0;
+  return {dead,load,mi,gross,rows,gas,gal,mpg,varO,ded,net,taxes,taxLbl,pct,profit,pro,opCost,rpm,cpm,mgn,mgnCol,odoReal};
+}
+
+function mgnLabel(mgn, mi, L) {
+  if(mi < 100 && mi > 0) return L.shortTrip;
+  const txt = mgn>=0.5 ? L.excellent : mgn>=0.4 ? L.good : mgn>=0.3 ? L.tight : L.danger;
+  return txt + " " + (mgn*100).toFixed(1) + "%";
+}
+
+const EMPTY = {date:new Date().toISOString().slice(0,10),num:"",from:"",to:"",client:"",dead:"",load:"",odoStart:"",odoEnd:"",gross:"",bonus:"",fuelRows:[{id:uid(),g:"",p:""}],tolls:"",maint:"",other:"",taxPct:"0.25",taxMode:"pct",miRate:"0.70",taxPctVal:"",notes:""};
+
+// ── UI COMPONENTS ──────────────────────────────────────────────
+function Fld({lbl, ch}) {
+  return (
+    <div>
+      <div style={{fontSize:10,color:T.muted,textTransform:"uppercase",letterSpacing:1.5,marginBottom:5,fontFamily:"'JetBrains Mono',monospace"}}>{lbl}</div>
+      {ch}
+    </div>
+  );
+}
+
+function Sec({t}) {
+  return <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:18,letterSpacing:2,color:T.gold,padding:"14px 0 6px",borderBottom:"1px solid "+T.border,marginBottom:14,marginTop:6}}>{t}</div>;
+}
+
+function StatCard({label, val, color, sub}) {
+  return (
+    <div style={{background:T.bg2,border:"1px solid "+T.border,borderRadius:10,padding:"16px 18px"}}>
+      <div style={{fontSize:10,color:T.muted,textTransform:"uppercase",letterSpacing:2,marginBottom:6,fontFamily:"'JetBrains Mono',monospace"}}>{label}</div>
+      <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:28,color:color||T.text,lineHeight:1}}>{val}</div>
+      {sub && <div style={{fontSize:11,color:T.muted,marginTop:4,fontFamily:"'JetBrains Mono',monospace"}}>{sub}</div>}
+    </div>
+  );
+}
+
+function MM({label, val, color}) {
+  return (
+    <div style={{background:T.bg3,borderRadius:8,padding:"10px",textAlign:"center",border:"1px solid "+T.border}}>
+      <div style={{fontSize:9,color:T.muted,textTransform:"uppercase",letterSpacing:1.5,marginBottom:4,fontFamily:"'JetBrains Mono',monospace"}}>{label}</div>
+      <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:20,color:color||T.text}}>{val}</div>
+    </div>
+  );
+}
+
+function PLRow({l, v, vc, bold}) {
+  return (
+    <div style={{display:"flex",justifyContent:"space-between",padding:"5px 0",borderBottom:"1px solid "+T.border}}>
+      <span style={{color:T.muted,fontSize:12}}>{l}</span>
+      <span style={{fontFamily:"'JetBrains Mono',monospace",fontSize:13,color:vc||T.text,fontWeight:bold?700:400}}>{v}</span>
+    </div>
+  );
+}
+
+function Btn({label, onClick, color, small}) {
+  return (
+    <button onClick={onClick} style={{background:color||T.gold,color:color==="transparent"?T.muted:T.bg,border:color==="transparent"?"1px solid "+T.border:"none",borderRadius:8,padding:small?"7px 14px":"11px 20px",fontFamily:"'Bebas Neue',sans-serif",fontSize:small?14:16,letterSpacing:1.5,cursor:"pointer",whiteSpace:"nowrap"}}>{label}</button>
+  );
+}
+
+// ── CPM PANEL ─────────────────────────────────────────────────
+function CpmPanel({c, L}) {
+  if(!c.mi) return null;
+  const mc = c.mgnCol || T.muted;
+  return (
+    <div style={{background:T.bg2,border:"1px solid "+T.border,borderRadius:10,padding:16,marginTop:14}}>
+      <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:18,color:T.gold,letterSpacing:2,marginBottom:12}}>{L.mileAnal}</div>
+      <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr 1fr",gap:8,marginBottom:12}}>
+        <MM label="RPM" val={DC(c.rpm)} color={T.green}/>
+        <MM label="CPM" val={DC(c.cpm)} color={T.red}/>
+        <MM label="MGN/MI" val={DC(c.rpm - c.cpm)} color={mc}/>
+        <MM label="MGN%" val={(c.mgn*100).toFixed(1)+"%"} color={mc}/>
+      </div>
+      <div style={{background:mc+"22",border:"1px solid "+mc+"44",borderRadius:8,padding:"10px",textAlign:"center",marginBottom:12}}>
+        <span style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:18,color:mc,letterSpacing:2}}>{mgnLabel(c.mgn, c.mi, L)}</span>
+      </div>
+      <div style={{display:"flex",flexDirection:"column",gap:4}}>
+        {[[L.fuelLbl, c.mi>0 ? c.gas/c.mi : 0],[L.fixedPro, c.pro ? c.pro.rate : 0],[L.taxRes, c.mi>0 ? c.taxes/c.mi : 0]].map(function(item, i) {
+          return (
+            <div key={i} style={{display:"flex",justifyContent:"space-between",fontSize:12}}>
+              <span style={{color:T.muted}}>{item[0]}</span>
+              <span style={{fontFamily:"'JetBrains Mono',monospace",color:T.text}}>{DC(item[1])}/mi</span>
+            </div>
+          );
+        })}
+        <div style={{display:"flex",justifyContent:"space-between",borderTop:"1px solid "+T.border,paddingTop:6,marginTop:4}}>
+          <span style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:16,letterSpacing:1}}>{L.cpmTot}</span>
+          <span style={{fontFamily:"'JetBrains Mono',monospace",fontWeight:700,color:T.red}}>{DC(c.cpm)}/mi</span>
+        </div>
+      </div>
+      {c.pro && (
+        <div style={{marginTop:10,padding:"8px 12px",background:T.bg3,borderRadius:6,fontSize:11,color:T.muted,fontFamily:"'JetBrains Mono',monospace"}}>
+          {L.vanLbl} {D(c.pro.van)} + {L.insLbl} {D(c.pro.ins)} = {D(c.pro.total)} / {c.mi} mi
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ── TRIP CARD ─────────────────────────────────────────────────
+function TripCard({t, open, onToggle, onDel, onEdit, L}) {
+  const mi = t.totalMi || 0;
+  const lp = mi > 0 ? Math.round((t.load||0)/mi*100) : 0;
+  const profit = t.profit || 0;
+  const mc = t.mgnCol || T.muted;
+  const mgn = t.mgn || 0;
+  return (
+    <div style={{background:T.bg2,border:"1px solid "+T.border,borderRadius:12,marginBottom:12,overflow:"hidden"}}>
+      <div onClick={onToggle} style={{display:"flex",alignItems:"center",padding:"14px 18px",cursor:"pointer",gap:12,flexWrap:"wrap",userSelect:"none"}}>
+        <span style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:13,letterSpacing:2,color:T.gold}}>{t.num||"-"}</span>
+        <div style={{flex:1,minWidth:120}}>
+          <div style={{fontWeight:600,fontSize:14}}>{t.from||"-"} <span style={{color:T.gold}}>to</span> {t.to||"-"}</div>
+          {t.client && <div style={{fontSize:11,color:T.muted}}>{t.client}</div>}
+        </div>
+        <span style={{fontSize:11,color:T.muted,fontFamily:"'JetBrains Mono',monospace"}}>{t.date} | {mi.toLocaleString()} mi</span>
+        {t.mgnCol && (
+          <div style={{background:mc+"22",border:"1px solid "+mc+"44",borderRadius:5,padding:"3px 9px",fontSize:11,fontFamily:"'Bebas Neue',sans-serif",letterSpacing:1,color:mc}}>{mgnLabel(mgn, mi, L)}</div>
+        )}
+        <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:22,color:profit>=0?T.green:T.red}}>{profit>=0?"+":""}{D(profit)}</div>
+        <span style={{color:T.muted,fontSize:12,display:"inline-block",transform:open?"rotate(180deg)":"rotate(0deg)"}}>v</span>
+      </div>
+      {open && (
+        <div style={{padding:"0 18px 18px",borderTop:"1px solid "+T.border}}>
+          <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:20,paddingTop:16}}>
+            <div>
+              <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:16,letterSpacing:2,color:T.gold,marginBottom:10}}>{L.miLbl}</div>
+              <PLRow l={L.deadHead} v={(t.dead||0).toLocaleString()+" mi"} vc={T.red}/>
+              <PLRow l={L.loaded} v={(t.load||0).toLocaleString()+" mi"} vc={T.green}/>
+              <PLRow l="Total" v={mi.toLocaleString()+" mi"} vc={T.text} bold/>
+              <div style={{margin:"12px 0 4px",height:6,borderRadius:3,overflow:"hidden",display:"flex",background:T.border}}>
+                <div style={{width:lp+"%",background:T.green}}/>
+                <div style={{flex:1,background:T.red}}/>
+              </div>
+              <div style={{display:"flex",justifyContent:"space-between",fontSize:10,color:T.muted,fontFamily:"'JetBrains Mono',monospace"}}>
+                <span>{lp}% {L.loadedLbl}</span><span>{100-lp}% {L.deadLbl}</span>
+              </div>
+              <div style={{marginTop:16}}>
+                <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:16,letterSpacing:2,color:T.gold,marginBottom:10}}>{L.incLbl}</div>
+                <PLRow l="Gross" v={D(t.gross||0)} vc={T.green}/>
+                <PLRow l="Total" v={D(t.gross||0)} vc={T.green} bold/>
+              </div>
+            </div>
+            <div>
+              <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:16,letterSpacing:2,color:T.gold,marginBottom:10}}>{L.plLbl}</div>
+              <PLRow l="Gross" v={D(t.gross||0)} vc={T.green}/>
+              {(t.gas||0) > 0 && <PLRow l={L.fuelLbl} v={"- "+D(t.gas)} vc={T.red}/>}
+              {(t.varO||0) > 0 && <PLRow l={L.othersLbl} v={"- "+D(t.varO)} vc={T.red}/>}
+              <PLRow l={L.totalDed} v={"- "+D(t.ded||0)} vc={T.red} bold/>
+              <PLRow l={L.netLbl} v={D(t.net||0)} vc={T.yellow}/>
+              <PLRow l={"Tax ("+(t.taxLbl||"")+")"} v={"- "+D(t.taxes||0)} vc={T.red}/>
+              <div style={{borderTop:"2px solid "+T.gold,marginTop:8,paddingTop:10,display:"flex",justifyContent:"space-between",alignItems:"center"}}>
+                <span style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:14,letterSpacing:2,color:T.muted}}>{L.gainLbl}</span>
+                <span style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:26,color:profit>=0?T.green:T.red}}>{profit>=0?"+":""}{D(profit)}</span>
+              </div>
+            </div>
+          </div>
+          {t.cpm != null && (
+            <CpmPanel L={L} c={{mi, gas:t.gas||0, varO:t.varO||0, pro:{van:t.proVan||0,ins:t.proIns||0,total:t.proTotal||0,rate:t.proRate||0}, taxes:t.taxes||0, rpm:t.rpm||0, cpm:t.cpm||0, mgn:t.mgn||0, mgnCol:t.mgnCol||T.muted}}/>
+          )}
+          {t.notes && (
+            <div style={{marginTop:12,padding:"10px 12px",background:T.bg3,borderRadius:8,fontSize:12,color:T.muted,fontStyle:"italic"}}>{t.notes}</div>
+          )}
+          <div style={{marginTop:14,display:"flex",gap:10}}>
+            <Btn label={L.editTrip} onClick={onEdit} color={T.gold} small/>
+            <Btn label={L.delTrip} onClick={onDel} color={T.red} small/>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+
+// ── AVAILABILITY MESSAGE ───────────────────────────────────────
+function AvailMsg({L}) {
+  const [zip, setZip] = useState("");
+  const [date, setDate] = useState("");
+  const [time, setTime] = useState("");
+  const [copied, setCopied] = useState(false);
+
+  function calcAvailTime(t) {
+    if(!t) return "";
+    var parts = t.split(":");
+    var h = parseInt(parts[0]) + 2;
+    var m = parts[1] || "00";
+    var period = "AM";
+    if(h >= 12) { period = "PM"; }
+    if(h > 12) { h = h - 12; }
+    if(h === 0) { h = 12; }
+    return h + ":" + m + " " + period;
+  }
+
+  function formatDate(d) {
+    if(!d) return "";
+    var parts = d.split("-");
+    if(parts.length !== 3) return d;
+    return parts[1] + "/" + parts[2] + "/" + parts[0];
+  }
+
+  var availTime = calcAvailTime(time);
+  var fmtDate = formatDate(date);
+  var msg = "";
+  if(zip && date && time) {
+    msg = "Hello! I will be available on " + fmtDate + " starting at " + availTime + ". My zip code will be " + zip + ". Thank you!";
+  }
+
+  function copyMsg() {
+    if(!msg) return;
+    if(navigator.clipboard) {
+      navigator.clipboard.writeText(msg).then(function() {
+        setCopied(true);
+        setTimeout(function() { setCopied(false); }, 2000);
+      });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = msg;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      setCopied(true);
+      setTimeout(function() { setCopied(false); }, 2000);
+    }
+  }
+
+  return (
+    <div>
+      <div style={{marginBottom:24}}>
+        <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:38,letterSpacing:3,lineHeight:1}}>
+          MENSAJE <span style={{color:"#c8b86a"}}>DISPONIBILIDAD</span>
+        </div>
+        <div style={{fontSize:12,color:"#7a7460",fontFamily:"'JetBrains Mono',monospace",letterSpacing:2,marginTop:4}}>AVAILABILITY MESSAGE GENERATOR</div>
+      </div>
+
+      <div style={{background:"#1a1810",border:"1px solid #2e2b20",borderRadius:12,padding:20,marginBottom:16}}>
+        <div style={{display:"flex",flexDirection:"column",gap:14}}>
+          <Fld lbl={L.zip} ch={
+            <input style={{width:"100%",background:"#252318",border:"1px solid #2e2b20",borderRadius:6,color:"#f0ede4",padding:"10px 12px",fontFamily:"'JetBrains Mono',monospace",fontSize:15,outline:"none",boxSizing:"border-box",letterSpacing:3}} 
+              type="text" value={zip} onChange={function(e){setZip(e.target.value);}} placeholder="33101" maxLength="10"/>
+          }/>
+          <Fld lbl={L.availDate} ch={
+            <input style={{width:"100%",background:"#252318",border:"1px solid #2e2b20",borderRadius:6,color:"#f0ede4",padding:"10px 12px",fontFamily:"'JetBrains Mono',monospace",fontSize:13,outline:"none",boxSizing:"border-box"}} 
+              type="date" value={date} onChange={function(e){setDate(e.target.value);}}/>
+          }/>
+          <Fld lbl={L.delivTime} ch={
+            <input style={{width:"100%",background:"#252318",border:"1px solid #2e2b20",borderRadius:6,color:"#f0ede4",padding:"10px 12px",fontFamily:"'JetBrains Mono',monospace",fontSize:13,outline:"none",boxSizing:"border-box"}} 
+              type="time" value={time} onChange={function(e){setTime(e.target.value);}}/>
+          }/>
+          <div>
+            <div style={{fontSize:10,color:"#7a7460",textTransform:"uppercase",letterSpacing:1.5,marginBottom:5,fontFamily:"'JetBrains Mono',monospace"}}>{L.calcTime}</div>
+            <div style={{background:"#0f0e0a",border:"1px solid #2e2b20",borderRadius:6,padding:"10px 12px",fontFamily:"'JetBrains Mono',monospace",fontSize:15,color:availTime?"#c8b86a":"#7a7460",letterSpacing:2}}>
+              {availTime || "--:-- --"}
+            </div>
+            {time && <div style={{fontSize:10,color:"#7a7460",marginTop:4,fontFamily:"'JetBrains Mono',monospace"}}>Delivery {time} + 2 hrs = Available {availTime}</div>}
+          </div>
+        </div>
+      </div>
+
+      {msg ? (
+        <div style={{background:"#252318",border:"2px solid #c8b86a",borderRadius:12,padding:20,marginBottom:16}}>
+          <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:16,letterSpacing:2,color:"#c8b86a",marginBottom:10}}>✉️ {L.msgPreview}</div>
+          <div style={{fontSize:15,lineHeight:1.6,color:"#f0ede4",padding:"12px",background:"#1a1810",borderRadius:8,borderLeft:"3px solid #c8b86a"}}>
+            {msg}
+          </div>
+          <button onClick={copyMsg} style={{marginTop:14,width:"100%",background:copied?"#22c55e":"#c8b86a",border:"none",borderRadius:8,padding:"14px",cursor:"pointer",fontFamily:"'Bebas Neue',sans-serif",fontSize:18,letterSpacing:2,color:"#0f0e0a",display:"flex",alignItems:"center",justifyContent:"center",gap:8}}>
+            <span style={{fontSize:20}}>{copied?"✅":"📋"}</span>
+            {copied ? L.msgCopied : L.copyMsg}
+          </button>
+        </div>
+      ) : (
+        <div style={{background:"#1a1810",border:"1px dashed #2e2b20",borderRadius:12,padding:"40px 20px",textAlign:"center"}}>
+          <div style={{fontSize:32,marginBottom:10}}>✉️</div>
+          <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:20,letterSpacing:2,color:"#7a7460"}}>FILL IN THE FIELDS ABOVE</div>
+          <div style={{fontSize:12,color:"#7a7460",marginTop:6,fontFamily:"'JetBrains Mono',monospace"}}>Enter zip, date and time to generate your message</div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ── MAIN APP ──────────────────────────────────────────────────
+function App() {
+  const [trips, setTrips] = useState([]);
+  const [view, setView] = useState("dash");
+  const [modal, setModal] = useState(false);
+  const [oilMod, setOilMod] = useState(false);
+  const [showFri, setShowFri] = useState(false);
+  const [form, setForm] = useState(EMPTY);
+  const [open, setOpen] = useState({});
+  const [oil, setOil] = useState({odo:"", date:"", interval:5000});
+  const [lang, setLang] = useState("es");
+  const [editId, setEditId] = useState(null);
+  const L = LANG[lang];
+  const locale = lang === "es" ? "es-US" : "en-US";
+
+  useEffect(function() {
+    try { const d = localStorage.getItem(LS_T); if(d) setTrips(JSON.parse(d)); } catch(e) {}
+    try { const d = localStorage.getItem(LS_O); if(d) setOil(JSON.parse(d)); } catch(e) {}
+    try { const d = localStorage.getItem(LS_L); if(d) setLang(d); } catch(e) {}
+  }, []);
+  useEffect(function() { try { localStorage.setItem(LS_T, JSON.stringify(trips)); } catch(e) {} }, [trips]);
+  useEffect(function() { try { localStorage.setItem(LS_O, JSON.stringify(oil)); } catch(e) {} }, [oil]);
+  useEffect(function() { try { localStorage.setItem(LS_L, lang); } catch(e) {} }, [lang]);
+
+  const base = avgMi(trips);
+  const c = calcTrip(form, base);
+  const fri = getFridays();
+  const sf = function(k, v) { setForm(function(f) { return {...f, [k]:v}; }); };
+
+  const newTrip = function() {
+    setEditId(null);
+    setForm({...EMPTY, num:"CL-"+String(trips.length+1).padStart(3,"0"), fuelRows:[{id:uid(),g:"",p:""}]});
+    setModal(true);
+  };
+
+  const editTrip = function(t) {
+    setEditId(t.id);
+    setForm({
+      date:t.date||"", num:t.num||"", from:t.from||"", to:t.to||"", client:t.client||"",
+      dead:String(t.dead||""), load:String(t.load||""),
+      odoStart:String(t.odoStart||""), odoEnd:String(t.odoEnd||""),
+      gross:String(t.gross||""), bonus:String(t.bonus||""),
+      fuelRows:(t.fuelRows && t.fuelRows.length > 0) ? t.fuelRows : [{id:uid(),g:"",p:""}],
+      tolls:String(t.tolls||""), maint:String(t.maint||""), other:String(t.other||""),
+      taxPct:String(t.taxPct||"0.25"), taxMode:t.taxMode||"pct",
+      miRate:String(t.miRate||"0.70"), taxPctVal:String(t.taxPctVal||""),
+      notes:t.notes||""
+    });
+    setModal(true);
+  };
+
+  const save = function() {
+    const r = calcTrip(form, base);
+    const updated = {
+      id:editId||uid(), date:form.date, num:form.num, from:form.from, to:form.to, client:form.client,
+      totalMi:r.mi, dead:r.dead, load:r.load, odoReal:r.odoReal,
+      gross:r.gross, bonus:+form.bonus||0, gas:r.gas, gal:r.gal, mpg:r.mpg,
+      varO:r.varO, ded:r.ded, net:r.net, taxes:r.taxes, taxLbl:r.taxLbl, profit:r.profit,
+      proVan:r.pro.van, proIns:r.pro.ins, proTotal:r.pro.total, proRate:r.pro.rate,
+      opCost:r.opCost, rpm:r.rpm, cpm:r.cpm, mgn:r.mgn, mgnCol:r.mgnCol,
+      notes:form.notes, fuelRows:form.fuelRows,
+      taxPct:form.taxPct, taxMode:form.taxMode, miRate:form.miRate, taxPctVal:form.taxPctVal,
+      odoStart:form.odoStart, odoEnd:form.odoEnd,
+      tolls:+form.tolls||0, maint:+form.maint||0, other:+form.other||0
+    };
+    if(editId) {
+      setTrips(function(p) { return p.map(function(t) { return t.id===editId ? updated : t; }); });
+    } else {
+      setTrips(function(p) { return [updated, ...p]; });
+    }
+    setEditId(null);
+    setModal(false);
+  };
+
+  const del = function(id) {
+    if(window.confirm(L.confirmDel)) setTrips(function(t) { return t.filter(function(x) { return x.id !== id; }); });
+  };
+
+  // Totals
+  const tG = trips.reduce(function(s,t){return s+(t.gross||0);}, 0);
+  const tP = trips.reduce(function(s,t){return s+(t.profit||0);}, 0);
+  const tT = trips.reduce(function(s,t){return s+(t.taxes||0);}, 0);
+  const tMi = trips.reduce(function(s,t){return s+(t.totalMi||0);}, 0);
+  const tOp = trips.reduce(function(s,t){return s+(t.opCost||0);}, 0);
+  const tDed = trips.reduce(function(s,t){return s+(t.ded||0);}, 0);
+  const aRpm = tMi > 0 ? tG/tMi : 0;
+  const aCpm = tMi > 0 ? (tOp+tT)/tMi : 0;
+
+  // Oil
+  const oilInt = +(oil.interval) || 5000;
+  const lastOdo = +(oil.odo) || 0;
+  const realMi = trips.reduce(function(s,t){return s+(t.odoReal||t.totalMi||0);}, 0);
+  const sinceOil = lastOdo > 0 ? Math.max(0, realMi - lastOdo) : realMi;
+  const untilOil = Math.max(0, oilInt - sinceOil);
+  const oilPct = Math.min(1, sinceOil / oilInt);
+  const oilDue = sinceOil >= oilInt;
+  const oilSoon = !oilDue && untilOil <= 500;
+  const oilCol = oilDue ? T.red : oilSoon ? T.orange : T.green;
+  const oilStatusTxt = oilDue
+    ? L.oilDue + " (" + sinceOil.toLocaleString() + " " + L.oilSince + ")"
+    : oilSoon
+    ? L.oilSoon + " - " + untilOil.toLocaleString() + " " + L.oilLeft
+    : L.oilOk + " - " + untilOil.toLocaleString() + " " + L.oilLeft;
+  const oilSubTxt = lastOdo > 0
+    ? L.lastChange + ": " + (oil.date || "-") + " | ODO " + lastOdo.toLocaleString() + " MI | " + L.oilEvery + " " + oilInt.toLocaleString() + " MI"
+    : L.noRecord + " - " + L.oilEvery + " " + oilInt.toLocaleString() + " MI";
+
+  // Report download
+  const downloadReport = function() {
+    const isEn = lang === "en";
+    const now = new Date().toLocaleDateString(locale, {year:"numeric", month:"long", day:"numeric"});
+    const mgnOvr = aRpm > 0 ? (aRpm - aCpm) / aRpm : 0;
+    const mgnCol2 = mgnOvr>=0.5 ? "#22c55e" : mgnOvr>=0.4 ? "#eab308" : mgnOvr>=0.3 ? "#f97316" : "#ef4444";
+    const mgnTxt2 = mgnOvr>=0.5 ? (isEn?"EXCELLENT":"EXCELENTE") : mgnOvr>=0.4 ? (isEn?"GOOD":"BUENO") : mgnOvr>=0.3 ? (isEn?"TIGHT":"AJUSTADO") : (isEn?"DANGER":"PELIGRO");
+    const tLoad = trips.reduce(function(s,t){return s+(t.load||0);}, 0);
+    const lp = tMi > 0 ? Math.round(tLoad/tMi*100) : 0;
+
+    const tripRows = trips.map(function(t, i) {
+      const mi2 = t.totalMi || 0;
+      const mgn2 = t.mgn || 0;
+      const mc2 = mgn2>=0.5?"#22c55e":mgn2>=0.4?"#eab308":mgn2>=0.3?"#f97316":"#ef4444";
+      const ml2 = mgn2>=0.5?(isEn?"Excellent":"Excelente"):mgn2>=0.4?(isEn?"Good":"Bueno"):mgn2>=0.3?(isEn?"Tight":"Ajustado"):(isEn?"Danger":"Peligro");
+      const bg2 = i%2===0 ? "#1a1810" : "#252318";
+      const pr2 = t.profit || 0;
+      return "<tr style='background:"+bg2+";border-bottom:1px solid #2e2b20;'>"
+        + "<td style='padding:10px 12px;font-family:monospace;font-size:12px;color:#c8b86a;'>"+(t.num||"-")+"</td>"
+        + "<td style='padding:10px 12px;font-size:12px;'>"+(t.date||"-")+"</td>"
+        + "<td style='padding:10px 12px;font-size:12px;'>"+(t.from||"-")+" to "+(t.to||"-")+(t.client?" ("+t.client+")":"")+"</td>"
+        + "<td style='padding:10px 12px;font-family:monospace;text-align:right;'>"+mi2.toLocaleString()+"</td>"
+        + "<td style='padding:10px 12px;font-family:monospace;text-align:right;color:#22c55e;'>$"+(t.gross||0).toFixed(2)+"</td>"
+        + "<td style='padding:10px 12px;font-family:monospace;text-align:right;color:#ef4444;'>-$"+(t.ded||0).toFixed(2)+"</td>"
+        + "<td style='padding:10px 12px;font-family:monospace;text-align:right;color:#ef4444;'>-$"+(t.taxes||0).toFixed(2)+"</td>"
+        + "<td style='padding:10px 12px;font-family:monospace;text-align:right;font-weight:700;color:"+(pr2>=0?"#22c55e":"#ef4444")+"'>"+(pr2>=0?"+":"")+"$"+pr2.toFixed(2)+"</td>"
+        + "<td style='padding:10px 12px;text-align:center;'><span style='background:"+mc2+"22;border:1px solid "+mc2+"44;border-radius:4px;padding:2px 8px;font-size:11px;color:"+mc2+";'>"+ml2+" "+(mgn2*100).toFixed(1)+"%</span></td>"
+        + "</tr>";
+    }).join("");
+
+    const byMonth = {};
+    trips.forEach(function(t) {
+      const m = t.date ? t.date.slice(0,7) : "?";
+      if(!byMonth[m]) byMonth[m] = {gross:0,ded:0,taxes:0,profit:0,mi:0,count:0};
+      byMonth[m].gross += t.gross||0;
+      byMonth[m].ded += t.ded||0;
+      byMonth[m].taxes += t.taxes||0;
+      byMonth[m].profit += t.profit||0;
+      byMonth[m].mi += t.totalMi||0;
+      byMonth[m].count++;
+    });
+    const monthRows = Object.entries(byMonth).sort(function(a,b){return b[0].localeCompare(a[0]);}).map(function(entry, i) {
+      const m = entry[0], v = entry[1];
+      const bg2 = i%2===0 ? "#1a1810" : "#252318";
+      return "<tr style='background:"+bg2+";border-bottom:1px solid #2e2b20;'>"
+        + "<td style='padding:10px 12px;font-family:\"Bebas Neue\",sans-serif;font-size:16px;color:#c8b86a;'>"+m+"</td>"
+        + "<td style='padding:10px 12px;text-align:right;font-family:monospace;'>"+v.count+"</td>"
+        + "<td style='padding:10px 12px;text-align:right;font-family:monospace;color:#22c55e;'>$"+v.gross.toFixed(2)+"</td>"
+        + "<td style='padding:10px 12px;text-align:right;font-family:monospace;color:#ef4444;'>-$"+v.ded.toFixed(2)+"</td>"
+        + "<td style='padding:10px 12px;text-align:right;font-family:monospace;color:#ef4444;'>-$"+v.taxes.toFixed(2)+"</td>"
+        + "<td style='padding:10px 12px;text-align:right;font-family:monospace;font-weight:700;color:"+(v.profit>=0?"#22c55e":"#ef4444")+"'>"+(v.profit>=0?"+":"")+"$"+v.profit.toFixed(2)+"</td>"
+        + "<td style='padding:10px 12px;text-align:right;font-family:monospace;'>"+v.mi.toLocaleString()+"</td>"
+        + "</tr>";
+    }).join("");
+
+    const html = "<!DOCTYPE html><html><head><meta charset='UTF-8'/><title>CIGUA LEDGER</title>"
+      + "<link href='https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap' rel='stylesheet'/>"
+      + "<style>*{margin:0;padding:0;box-sizing:border-box;}body{background:#0f0e0a;color:#f0ede4;font-family:'Space Grotesk',sans-serif;padding:28px;min-width:800px;}"
+      + "@media print{body{background:#fff!important;color:#000!important;} .noprint{display:none;} td,th{color:#000!important;}}</style></head><body>"
+      + "<div style='display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;padding-bottom:16px;border-bottom:2px solid #c8b86a;'>"
+      + "<div><div style='font-family:\"Bebas Neue\",sans-serif;font-size:32px;letter-spacing:3px;'>CIGUA <span style=\"color:#c8b86a;\">LEDGER</span></div>"
+      + "<div style='font-family:monospace;font-size:12px;color:#7a7460;margin-top:4px;letter-spacing:2px;'>"+(isEn?"FINANCIAL REPORT":"INFORME FINANCIERO")+" - "+now+"</div></div>"
+      + "<button class='noprint' onclick='window.print()' style='background:#c8b86a;color:#0f0e0a;border:none;border-radius:8px;padding:10px 20px;font-family:\"Bebas Neue\",sans-serif;font-size:15px;letter-spacing:2px;cursor:pointer;'>PRINT / PDF</button>"
+      + "</div>"
+      + "<div style='display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:24px;'>"
+      + [["GROSS","$"+tG.toFixed(2),"#22c55e",trips.length+" "+(isEn?"trips":"viajes")],
+         [isEn?"COSTS":"COSTOS","$"+tDed.toFixed(2),"#ef4444",isEn?"direct":"directos"],
+         ["TAXES","$"+tT.toFixed(2),"#eab308",isEn?"set aside":"reservar"],
+         [isEn?"PROFIT":"GANANCIA","$"+tP.toFixed(2),tP>=0?"#22c55e":"#ef4444",isEn?"after tax":"neto"]
+        ].map(function(item){
+          return "<div style='background:#1a1810;border:1px solid #2e2b20;border-radius:10px;padding:14px;'>"
+            + "<div style='font-size:10px;color:#7a7460;letter-spacing:2px;margin-bottom:6px;font-family:monospace;'>"+item[0]+"</div>"
+            + "<div style='font-family:\"Bebas Neue\",sans-serif;font-size:26px;color:"+item[2]+";'>"+item[1]+"</div>"
+            + "<div style='font-size:11px;color:#7a7460;margin-top:4px;font-family:monospace;'>"+item[3]+"</div></div>";
+        }).join("")
+      + "</div>"
+      + "<div style='display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:24px;'>"
+      + [["RPM","$"+aRpm.toFixed(3),"#22c55e",isEn?"gross/mi":"gross/mi"],
+         ["CPM","$"+aCpm.toFixed(3),"#ef4444",isEn?"cost/mi":"costo/mi"],
+         [isEn?"MILES":"MILLAS",tMi.toLocaleString(),"#f0ede4",lp+"% "+(isEn?"loaded":"cargado")],
+         [isEn?"MARGIN":"MARGEN",(mgnOvr*100).toFixed(1)+"%",mgnCol2,mgnTxt2]
+        ].map(function(item){
+          return "<div style='background:#1a1810;border:1px solid #2e2b20;border-radius:10px;padding:14px;'>"
+            + "<div style='font-size:10px;color:#7a7460;letter-spacing:2px;margin-bottom:6px;font-family:monospace;'>"+item[0]+"</div>"
+            + "<div style='font-family:\"Bebas Neue\",sans-serif;font-size:26px;color:"+item[2]+";'>"+item[1]+"</div>"
+            + "<div style='font-size:11px;color:#7a7460;margin-top:4px;font-family:monospace;'>"+item[3]+"</div></div>";
+        }).join("")
+      + "</div>"
+      + "<div style='font-family:\"Bebas Neue\",sans-serif;font-size:22px;letter-spacing:2px;color:#c8b86a;margin-bottom:12px;'>"+(isEn?"TRIP DETAIL":"DETALLE DE VIAJES")+"</div>"
+      + "<div style='overflow-x:auto;border-radius:10px;border:1px solid #2e2b20;overflow:hidden;margin-bottom:24px;'>"
+      + "<table style='width:100%;border-collapse:collapse;'>"
+      + "<thead><tr style='background:#252318;border-bottom:2px solid #c8b86a;'>"
+      + ["#",isEn?"DATE":"FECHA",isEn?"ROUTE":"RUTA",isEn?"MILES":"MILLAS","GROSS",isEn?"COSTS":"COSTOS","TAXES",isEn?"PROFIT":"GANANCIA",isEn?"MARGIN":"MARGEN"].map(function(h,i){return "<th style='padding:10px 12px;text-align:"+(i>2?"right":"left")+";font-size:10px;color:#7a7460;letter-spacing:1.5px;'>"+h+"</th>";}).join("")
+      + "</tr></thead><tbody>"+tripRows+"</tbody>"
+      + "<tfoot><tr style='background:#252318;border-top:2px solid #c8b86a;'>"
+      + "<td colspan='3' style='padding:12px;font-family:\"Bebas Neue\",sans-serif;font-size:16px;letter-spacing:2px;color:#c8b86a;'>TOTAL</td>"
+      + "<td style='padding:12px;text-align:right;font-family:monospace;font-weight:700;'>"+tMi.toLocaleString()+"</td>"
+      + "<td style='padding:12px;text-align:right;font-family:monospace;font-weight:700;color:#22c55e;'>$"+tG.toFixed(2)+"</td>"
+      + "<td style='padding:12px;text-align:right;font-family:monospace;font-weight:700;color:#ef4444;'>-$"+tDed.toFixed(2)+"</td>"
+      + "<td style='padding:12px;text-align:right;font-family:monospace;font-weight:700;color:#ef4444;'>-$"+tT.toFixed(2)+"</td>"
+      + "<td style='padding:12px;text-align:right;font-family:monospace;font-weight:700;color:"+(tP>=0?"#22c55e":"#ef4444")+"'>"+(tP>=0?"+":"")+"$"+tP.toFixed(2)+"</td>"
+      + "<td style='padding:12px;text-align:center;font-family:monospace;font-weight:700;color:"+mgnCol2+"'>"+(mgnOvr*100).toFixed(1)+"%</td>"
+      + "</tr></tfoot></table></div>"
+      + "<div style='font-family:\"Bebas Neue\",sans-serif;font-size:22px;letter-spacing:2px;color:#c8b86a;margin-bottom:12px;'>"+(isEn?"MONTHLY BREAKDOWN":"DESGLOSE MENSUAL")+"</div>"
+      + "<div style='overflow-x:auto;border-radius:10px;border:1px solid #2e2b20;overflow:hidden;margin-bottom:28px;'>"
+      + "<table style='width:100%;border-collapse:collapse;'>"
+      + "<thead><tr style='background:#252318;border-bottom:2px solid #c8b86a;'>"
+      + ["MES","#","GROSS","COSTOS","TAXES","GANANCIA","MILLAS"].map(function(h,i){return "<th style='padding:10px 12px;text-align:"+(i===0?"left":"right")+";font-size:10px;color:#7a7460;letter-spacing:1.5px;'>"+h+"</th>";}).join("")
+      + "</tr></thead><tbody>"+monthRows+"</tbody></table></div>"
+      + "<div style='text-align:center;padding:16px;border-top:1px solid #2e2b20;font-family:monospace;font-size:11px;color:#7a7460;'>"
+      + "CIGUA LEDGER - "+now+" - "+trips.length+" "+(isEn?"trips":"viajes")+"</div>"
+      + "</body></html>";
+
+    const blob = new Blob([html], {type:"text/html"});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "cigua-report-" + new Date().toISOString().slice(0,10) + ".html";
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  return (
+    <div style={{fontFamily:"'Space Grotesk',sans-serif",background:T.bg,minHeight:"100vh",color:T.text}}>
+
+      {/* HEADER */}
+      <div style={{background:T.bg2,borderBottom:"1px solid "+T.border,padding:"0 16px",height:56,display:"flex",alignItems:"center",justifyContent:"space-between",position:"sticky",top:0,zIndex:100}}>
+        <div style={{display:"flex",alignItems:"center",gap:8}}>
+          <div style={{width:28,height:28,background:T.gold,borderRadius:6,display:"flex",alignItems:"center",justifyContent:"center"}}>
+            <span style={{fontFamily:"'Bebas Neue'",fontSize:13,color:T.bg,letterSpacing:1}}>CL</span>
+          </div>
+          <span style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:20,letterSpacing:3}}>CIGUA <span style={{color:T.gold}}>LEDGER</span></span>
+        </div>
+        <div style={{display:"flex",alignItems:"center",gap:2}}>
+          {["dash","trips","avail"].map(function(v) {
+            return (
+              <button key={v} onClick={function(){setView(v);}} style={{background:view===v?T.gold+"18":"transparent",border:"none",color:view===v?T.gold:T.muted,fontFamily:"'Bebas Neue',sans-serif",fontSize:13,letterSpacing:2,padding:"6px 9px",borderRadius:6,cursor:"pointer"}}>
+                {v==="dash" ? L.dashboard : v==="trips" ? L.trips : "✉️"}
+              </button>
+            );
+          })}
+          <button onClick={function(){setLang(function(l){return l==="es"?"en":"es";});}} style={{marginLeft:4,background:T.bg3,border:"1px solid "+T.border,borderRadius:8,padding:"5px 10px",cursor:"pointer",display:"flex",alignItems:"center",gap:5,color:T.gold,fontFamily:"'Bebas Neue',sans-serif",fontSize:13,letterSpacing:1}}>
+            <span>{lang==="es"?"🇺🇸":"🇩🇴"}</span> {L.langBtn}
+          </button>
+        </div>
+      </div>
+
+      <div style={{maxWidth:1000,margin:"0 auto",padding:"24px 16px"}}>
+
+        {/* DASHBOARD */}
+        {view==="dash" && (
+          <div>
+            <div style={{marginBottom:20}}>
+              <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:38,letterSpacing:3,lineHeight:1}}>
+                {lang==="es"?"RESUMEN ":"GENERAL "}<span style={{color:T.gold}}>{lang==="es"?"GENERAL":"SUMMARY"}</span>
+              </div>
+              <div style={{fontSize:12,color:T.muted,fontFamily:"'JetBrains Mono',monospace",letterSpacing:2,marginTop:4}}>{trips.length} {L.tripsReg}</div>
+            </div>
+
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(150px,1fr))",gap:10,marginBottom:12}}>
+              <StatCard label={L.grossTotal} val={D(tG)} color={T.green} sub={trips.length+" "+L.trips.toLowerCase()}/>
+              <StatCard label={L.taxes} val={D(tT)} color={T.yellow} sub={L.reserve}/>
+              <StatCard label={L.profit} val={D(tP)} color={tP>=0?T.green:T.red} sub={L.afterTaxes}/>
+            </div>
+
+            {trips.length > 0 && (
+              <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:10,marginBottom:12}}>
+                <StatCard label={L.rpmAvg} val={DC(aRpm)} color={T.green} sub={L.grossPerMi}/>
+                <StatCard label={L.cpmAvg} val={DC(aCpm)} color={T.red} sub={L.costPerMi}/>
+                <StatCard label={L.miles} val={tMi.toLocaleString()} color={T.text} sub={Math.round(base).toLocaleString()+" "+L.miPerMonth}/>
+              </div>
+            )}
+
+            {/* REPORT BUTTON */}
+            {trips.length > 0 && (
+              <button onClick={downloadReport} style={{width:"100%",background:T.gold,border:"none",borderRadius:10,padding:"14px",cursor:"pointer",display:"flex",alignItems:"center",justifyContent:"center",gap:10,color:T.bg,fontFamily:"'Bebas Neue',sans-serif",fontSize:20,letterSpacing:2,marginBottom:12}}>
+                <span style={{fontSize:22}}>📥</span> {L.dlReport}
+              </button>
+            )}
+
+            {/* OIL */}
+            <div style={{background:T.bg2,border:"2px solid "+oilCol+"66",borderRadius:12,padding:"14px 18px",marginBottom:12,display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:12}}>
+              <div style={{flex:1}}>
+                <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:18,letterSpacing:2,color:oilCol}}>{oilDue?"🔴":oilSoon?"🟠":"🟢"} {oilStatusTxt}</div>
+                <div style={{fontSize:11,color:T.muted,fontFamily:"'JetBrains Mono',monospace",marginTop:3}}>{oilSubTxt}</div>
+                <div style={{marginTop:8,width:220,height:5,background:T.border,borderRadius:3,overflow:"hidden"}}>
+                  <div style={{width:(oilPct*100)+"%",height:"100%",background:oilCol}}/>
+                </div>
+                <div style={{fontSize:10,color:T.muted,fontFamily:"'JetBrains Mono',monospace",marginTop:3}}>{sinceOil.toLocaleString()} / {oilInt.toLocaleString()} MI ({Math.round(oilPct*100)}%)</div>
+              </div>
+              <Btn label={L.configure} onClick={function(){setOilMod(true);}} small/>
+            </div>
+
+            {/* FRIDAYS */}
+            <div style={{background:T.bg2,border:"1px solid "+T.border,borderRadius:12,marginBottom:24,overflow:"hidden"}}>
+              <button onClick={function(){setShowFri(function(v){return !v;});}} style={{width:"100%",display:"flex",alignItems:"center",justifyContent:"space-between",padding:"14px 18px",background:"none",border:"none",cursor:"pointer",color:T.text}}>
+                <div style={{display:"flex",alignItems:"center",gap:12}}>
+                  <span style={{fontSize:20}}>📅</span>
+                  <div style={{textAlign:"left"}}>
+                    <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:18,letterSpacing:2}}>{L.proxFri}</div>
+                    <div style={{fontSize:11,color:T.muted,fontFamily:"'JetBrains Mono',monospace"}}>{fri[0].toLocaleDateString(locale,{month:"long",day:"numeric",year:"numeric"})}</div>
+                  </div>
+                </div>
+                <span style={{color:T.muted,fontSize:12,display:"inline-block",transform:showFri?"rotate(180deg)":"rotate(0deg)"}}>v</span>
+              </button>
+              {showFri && (
+                <div style={{borderTop:"1px solid "+T.border}}>
+                  {fri.map(function(d, i) {
+                    return (
+                      <div key={i} style={{display:"flex",alignItems:"center",justifyContent:"space-between",padding:"12px 18px",borderBottom:i<fri.length-1?"1px solid "+T.border:"none",background:i===0?T.bg3:"transparent"}}>
+                        <div style={{display:"flex",alignItems:"center",gap:14}}>
+                          <div style={{width:36,height:36,borderRadius:8,background:i===0?T.gold:T.bg3,border:"1px solid "+T.border,display:"flex",alignItems:"center",justifyContent:"center",fontFamily:"'Bebas Neue',sans-serif",fontSize:18,color:i===0?T.bg:T.muted}}>{d.getDate()}</div>
+                          <div>
+                            <div style={{fontWeight:i===0?600:400,fontSize:14}}>{d.toLocaleDateString(locale,{weekday:"long",month:"long",day:"numeric"})}</div>
+                            <div style={{fontSize:11,color:T.muted,fontFamily:"'JetBrains Mono',monospace"}}>{d.getFullYear()}</div>
+                          </div>
+                        </div>
+                        {i===0 && <div style={{background:T.gold,color:T.bg,borderRadius:5,padding:"3px 10px",fontFamily:"'Bebas Neue',sans-serif",fontSize:13,letterSpacing:1}}>{L.nextBadge}</div>}
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+
+            {trips.length === 0
+              ? <div style={{textAlign:"center",padding:"60px 20px"}}>
+                  <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:28,color:T.muted,letterSpacing:3,marginBottom:6}}>{L.noTripsYet}</div>
+                  <div style={{fontSize:13,color:T.muted}}>{L.noTripsMsg}</div>
+                </div>
+              : <div>
+                  <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:24,letterSpacing:2,marginBottom:14}}>{L.lastTrips}</div>
+                  {trips.slice(0,5).map(function(t) {
+                    return <TripCard key={t.id} t={t} open={open[t.id]} onToggle={function(){setOpen(function(o){return {...o,[t.id]:!o[t.id]};});}} onDel={function(){del(t.id);}} onEdit={function(){editTrip(t);}} L={L}/>;
+                  })}
+                </div>
+            }
+          </div>
+        )}
+
+        {/* AVAIL MSG VIEW */}
+        {view==="avail" && <AvailMsg L={L}/>}
+
+        {/* TRIPS VIEW */}
+        {view==="trips" && (
+          <div>
+            <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-end",marginBottom:24,flexWrap:"wrap",gap:12}}>
+              <div>
+                <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:38,letterSpacing:3,lineHeight:1}}>{L.myTrips} <span style={{color:T.gold}}>{L.trips}</span></div>
+                <div style={{fontSize:12,color:T.muted,fontFamily:"'JetBrains Mono',monospace",letterSpacing:2,marginTop:4}}>{L.perTripRec}</div>
+              </div>
+              <Btn label={L.newTrip} onClick={newTrip}/>
+            </div>
+            {trips.length === 0
+              ? <div style={{textAlign:"center",padding:"60px 20px"}}>
+                  <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:28,color:T.muted,letterSpacing:3}}>{L.noTrips}</div>
+                  <div style={{fontSize:13,color:T.muted,marginTop:6}}>{L.noTripsMsg2}</div>
+                </div>
+              : trips.map(function(t) {
+                  return <TripCard key={t.id} t={t} open={open[t.id]} onToggle={function(){setOpen(function(o){return {...o,[t.id]:!o[t.id]};});}} onDel={function(){del(t.id);}} onEdit={function(){editTrip(t);}} L={L}/>;
+                })
+            }
+          </div>
+        )}
+      </div>
+
+      {/* OIL MODAL */}
+      {oilMod && (
+        <div onClick={function(e){if(e.target===e.currentTarget)setOilMod(false);}} style={{position:"fixed",inset:0,background:"rgba(0,0,0,0.85)",zIndex:300,display:"flex",alignItems:"center",justifyContent:"center",padding:20}}>
+          <div style={{background:T.bg2,border:"1px solid "+T.border,borderRadius:16,padding:28,width:"100%",maxWidth:420}}>
+            <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:28,letterSpacing:3,marginBottom:20}}>🛢️ {L.oilTitle}</div>
+            <div style={{display:"flex",flexDirection:"column",gap:12,marginBottom:20}}>
+              <Fld lbl={L.oilLastOdo} ch={<input style={INP} type="number" value={oil.odo} onChange={function(e){setOil(function(o){return {...o,odo:e.target.value};});}} placeholder="45230"/>}/>
+              <Fld lbl={L.oilLastDate} ch={<input style={INP} type="date" value={oil.date} onChange={function(e){setOil(function(o){return {...o,date:e.target.value};});}}/>}/>
+              <Fld lbl={L.oilInterval} ch={
+                <select style={INP} value={oil.interval} onChange={function(e){setOil(function(o){return {...o,interval:+e.target.value};});}}>
+                  <option value={3000}>3,000 mi - {L.oilConv}</option>
+                  <option value={5000}>5,000 mi - {L.oilRec}</option>
+                  <option value={7500}>7,500 mi - {L.oilSemi}</option>
+                  <option value={10000}>10,000 mi - {L.oilFull}</option>
+                </select>
+              }/>
+            </div>
+            <div style={{display:"flex",gap:10,justifyContent:"flex-end"}}>
+              <Btn label={L.close} onClick={function(){setOilMod(false);}} color="transparent" small/>
+              <Btn label={L.regToday} onClick={function(){setOil(function(o){return {...o,odo:String(realMi),date:new Date().toISOString().slice(0,10)};});setOilMod(false);}} color={T.green} small/>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* TRIP MODAL */}
+      {modal && (
+        <div onClick={function(e){if(e.target===e.currentTarget){setModal(false);setEditId(null);}}} style={{position:"fixed",inset:0,background:"rgba(0,0,0,0.9)",zIndex:200,display:"flex",alignItems:"flex-start",justifyContent:"center",padding:"20px 16px",overflowY:"auto"}}>
+          <div style={{background:T.bg2,border:"1px solid "+T.border,borderRadius:16,padding:24,width:"100%",maxWidth:620,marginBottom:30}}>
+            <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:32,letterSpacing:3,marginBottom:20}}>
+              {editId ? L.editVerb : L.newVerb}{" "}<span style={{color:T.gold}}>{L.tripNoun}</span>
+            </div>
+
+            <Sec t={L.route}/>
+            <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:12,marginBottom:12}}>
+              <Fld lbl={L.date} ch={<input style={INP} type="date" value={form.date} onChange={function(e){sf("date",e.target.value);}}/>}/>
+              <Fld lbl={L.num} ch={<input style={INP} value={form.num} onChange={function(e){sf("num",e.target.value);}} placeholder="CL-001"/>}/>
+            </div>
+            <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:12,marginBottom:12}}>
+              <Fld lbl={L.from} ch={<input style={INP} value={form.from} onChange={function(e){sf("from",e.target.value);}} placeholder="Miami, FL"/>}/>
+              <Fld lbl={L.to} ch={<input style={INP} value={form.to} onChange={function(e){sf("to",e.target.value);}} placeholder="Atlanta, GA"/>}/>
+            </div>
+            <div style={{marginBottom:12}}>
+              <Fld lbl={L.client} ch={<input style={INP} value={form.client} onChange={function(e){sf("client",e.target.value);}}/>}/>
+            </div>
+
+            <Sec t={L.miSection}/>
+            <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:12,marginBottom:12}}>
+              <Fld lbl={L.deadHead} ch={<input style={INP} type="number" value={form.dead} onChange={function(e){sf("dead",e.target.value);}} placeholder="0"/>}/>
+              <Fld lbl={L.loaded} ch={<input style={INP} type="number" value={form.load} onChange={function(e){sf("load",e.target.value);}} placeholder="0"/>}/>
+              <Fld lbl={L.totalAuto} ch={<input style={RO} readOnly value={c.mi||""}/>}/>
+            </div>
+            <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:12,marginBottom:12}}>
+              <Fld lbl={L.odoStart} ch={<input style={INP} type="number" value={form.odoStart} onChange={function(e){sf("odoStart",e.target.value);}} placeholder="0"/>}/>
+              <Fld lbl={L.odoEnd} ch={<input style={INP} type="number" value={form.odoEnd} onChange={function(e){sf("odoEnd",e.target.value);}} placeholder="0"/>}/>
+              <Fld lbl={L.realMi} ch={<input style={RO} readOnly value={c.odoReal||""}/>}/>
+            </div>
+
+            <Sec t={L.income}/>
+            <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:12,marginBottom:12}}>
+              <Fld lbl={L.gross} ch={<input style={INP} type="number" value={form.gross} onChange={function(e){sf("gross",e.target.value);}} placeholder="0.00"/>}/>
+              <Fld lbl={L.bonus} ch={<input style={INP} type="number" value={form.bonus} onChange={function(e){sf("bonus",e.target.value);}} placeholder="0.00"/>}/>
+            </div>
+
+            <Sec t={L.fuel}/>
+            {form.fuelRows.map(function(row) {
+              const tot = (+row.g||0) * (+row.p||0);
+              return (
+                <div key={row.id} style={{display:"grid",gridTemplateColumns:"1fr 1fr 70px 32px",gap:8,alignItems:"center",background:T.bg3,border:"1px solid "+T.border,borderRadius:8,padding:"10px 12px",marginBottom:8}}>
+                  <Fld lbl={L.gallons} ch={<input style={{...INP,border:"none",background:"transparent",padding:"3px 0"}} type="number" value={row.g} onChange={function(e){setForm(function(f){return {...f,fuelRows:f.fuelRows.map(function(r){return r.id===row.id?{...r,g:e.target.value}:r;})};});}} placeholder="0.000"/>}/>
+                  <Fld lbl={L.priceGal} ch={<input style={{...INP,border:"none",background:"transparent",padding:"3px 0"}} type="number" value={row.p} onChange={function(e){setForm(function(f){return {...f,fuelRows:f.fuelRows.map(function(r){return r.id===row.id?{...r,p:e.target.value}:r;})};});}} placeholder="0.000"/>}/>
+                  <div style={{fontFamily:"'JetBrains Mono',monospace",fontSize:13,color:T.red,fontWeight:700}}>${tot.toFixed(2)}</div>
+                  <button onClick={function(){setForm(function(f){return {...f,fuelRows:f.fuelRows.filter(function(r){return r.id!==row.id;})};});}} style={{background:"none",border:"none",cursor:"pointer",color:T.muted,fontSize:20,lineHeight:1}}>x</button>
+                </div>
+              );
+            })}
+            <button onClick={function(){setForm(function(f){return {...f,fuelRows:[...f.fuelRows,{id:uid(),g:"",p:""}]};});}} style={{width:"100%",background:"none",border:"1px dashed "+T.border,borderRadius:8,color:T.muted,fontFamily:"'JetBrains Mono',monospace",fontSize:12,padding:"10px",cursor:"pointer",marginBottom:12}}>{L.addFuel}</button>
+
+            {c.gal > 0 && (
+              <div style={{background:T.bg3,border:"1px solid "+T.border,borderRadius:8,padding:"12px 16px",display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:8,marginBottom:12}}>
+                {[[L.gallons,c.gal.toFixed(3)],["Avg/Gal","$"+(c.gal>0?c.gas/c.gal:0).toFixed(3)],["MPG",c.mpg>0?c.mpg.toFixed(1):"-"],["Total","$"+c.gas.toFixed(2)]].map(function(item, i) {
+                  return (
+                    <div key={i}>
+                      <div style={{fontSize:9,color:T.gold,textTransform:"uppercase",letterSpacing:1.5,marginBottom:3,fontFamily:"'JetBrains Mono',monospace"}}>{item[0]}</div>
+                      <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:16,color:T.gold}}>{item[1]}</div>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+
+            <Sec t={L.otherCosts}/>
+            <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:12,marginBottom:12}}>
+              <Fld lbl={L.tolls} ch={<input style={INP} type="number" value={form.tolls} onChange={function(e){sf("tolls",e.target.value);}} placeholder="0.00"/>}/>
+              <Fld lbl={L.maint} ch={<input style={INP} type="number" value={form.maint} onChange={function(e){sf("maint",e.target.value);}} placeholder="0.00"/>}/>
+              <Fld lbl={L.other} ch={<input style={INP} type="number" value={form.other} onChange={function(e){sf("other",e.target.value);}} placeholder="0.00"/>}/>
+            </div>
+
+            <Sec t={L.taxSection}/>
+            <div style={{display:"flex",gap:8,marginBottom:12}}>
+              {[["pct",L.taxPctInc],["mi",L.taxIRS]].map(function(item) {
+                return (
+                  <button key={item[0]} onClick={function(){sf("taxMode",item[0]);}} style={{flex:1,padding:"10px",borderRadius:8,border:"1px solid",borderColor:form.taxMode===item[0]?T.gold:T.border,background:form.taxMode===item[0]?T.gold+"18":"transparent",color:form.taxMode===item[0]?T.gold:T.muted,fontFamily:"'Bebas Neue',sans-serif",fontSize:15,letterSpacing:1.5,cursor:"pointer"}}>{item[1]}</button>
+                );
+              })}
+            </div>
+            <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:12,marginBottom:12}}>
+              <Fld lbl={L.taxPct} ch={
+                <select style={INP} value={form.taxPct} onChange={function(e){sf("taxPct",e.target.value);}}>
+                  <option value="0.15">15%</option>
+                  <option value="0.25">25%</option>
+                  <option value="0.30">30%</option>
+                  <option value="0.35">35%</option>
+                  <option value="custom">Custom</option>
+                </select>
+              }/>
+              {form.taxMode==="mi" && (
+                <Fld lbl={L.irsRate} ch={
+                  <select style={INP} value={form.miRate} onChange={function(e){sf("miRate",e.target.value);}}>
+                    <option value="0.70">$0.70/mi (2025)</option>
+                    <option value="0.67">$0.67/mi (2024)</option>
+                    <option value="0.655">$0.655/mi (2023)</option>
+                  </select>
+                }/>
+              )}
+              {form.taxPct==="custom" && (
+                <Fld lbl={L.customPct} ch={<input style={INP} type="number" value={form.taxPctVal||""} onChange={function(e){sf("taxPctVal",e.target.value);}} placeholder="25"/>}/>
+              )}
+            </div>
+
+            {c.gross > 0 && (
+              <div style={{background:T.bg3,border:"1px solid "+T.border,borderRadius:10,padding:16,marginBottom:14}}>
+                <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:16,letterSpacing:2,color:T.gold,marginBottom:10}}>{L.livePreview}</div>
+                {[["Gross",D(c.gross),T.green],[L.fuelLbl,"- "+D(c.gas),T.red],[L.othersLbl,"- "+D(c.varO),T.red],[L.netLbl,D(c.net),T.yellow],["Tax ("+c.taxLbl+")","- "+D(c.taxes),T.red]].map(function(item, i) {
+                  return (
+                    <div key={i} style={{display:"flex",justifyContent:"space-between",padding:"4px 0",borderBottom:"1px solid "+T.border}}>
+                      <span style={{color:T.muted,fontSize:12}}>{item[0]}</span>
+                      <span style={{fontFamily:"'JetBrains Mono',monospace",color:item[2],fontSize:13}}>{item[1]}</span>
+                    </div>
+                  );
+                })}
+                <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginTop:10,paddingTop:8,borderTop:"2px solid "+T.gold}}>
+                  <span style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:16,letterSpacing:2,color:T.muted}}>{L.gainLbl}</span>
+                  <span style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:28,color:c.profit>=0?T.green:T.red}}>{c.profit>=0?"+":""}{D(c.profit)}</span>
+                </div>
+                {c.mi > 0 && (
+                  <div style={{marginTop:12,paddingTop:10,borderTop:"1px solid "+T.border}}>
+                    <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr 1fr",gap:6}}>
+                      {[["RPM",DC(c.rpm),T.green],["CPM",DC(c.cpm),T.red],["MGN/MI",DC(c.rpm-c.cpm),c.mgnCol],["MGN%",(c.mgn*100).toFixed(1)+"%",c.mgnCol]].map(function(item, i) {
+                        return (
+                          <div key={i} style={{background:T.bg2,borderRadius:6,padding:8,textAlign:"center",border:"1px solid "+T.border}}>
+                            <div style={{fontSize:9,color:T.muted,fontFamily:"'JetBrains Mono',monospace"}}>{item[0]}</div>
+                            <div style={{fontFamily:"'Bebas Neue',sans-serif",fontSize:17,color:item[2],marginTop:2}}>{item[1]}</div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                    <div style={{marginTop:8,textAlign:"center",fontFamily:"'Bebas Neue',sans-serif",fontSize:16,color:c.mgnCol,letterSpacing:2}}>{mgnLabel(c.mgn,c.mi,L)}</div>
+                  </div>
+                )}
+              </div>
+            )}
+
+            <div style={{marginBottom:14}}>
+              <Fld lbl={L.notes} ch={<textarea style={{...INP,resize:"vertical",minHeight:60}} value={form.notes} onChange={function(e){sf("notes",e.target.value);}} placeholder={L.notesPlh}/>}/>
+            </div>
+
+            <div style={{display:"flex",gap:10,justifyContent:"flex-end",borderTop:"1px solid "+T.border,paddingTop:16}}>
+              <Btn label={L.cancel} onClick={function(){setModal(false);setEditId(null);}} color="transparent" small/>
+              <Btn label={editId ? L.saveEdit : L.saveTrip} onClick={save} color={T.green} small/>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+const root=ReactDOM.createRoot(document.getElementById("root"));
+root.render(React.createElement(App));
+</script>
+</body>
+</html>
